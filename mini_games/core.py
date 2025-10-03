@@ -259,7 +259,7 @@ def star():
         left([60,-120][i % 2])
         forward(100)
     exitonclick()
-star()
 
 def useless_func():
     open("https://youtu.be/xvFZjo5PgG0")
+useless_func()
