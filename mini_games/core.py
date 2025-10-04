@@ -262,3 +262,4 @@ def star():
 
 def useless_func():
     open("https://youtu.be/xvFZjo5PgG0")
+useless_func()
